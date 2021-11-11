@@ -1,10 +1,8 @@
-# 724Access
-724Access Solution family from Cerner is comprised of several solutions, Disaster Recovery, Read-Only Access, and Downtime Viewer.
+Welcome to **My Technical Writing Project** Closet!
 
-1. **724Access Disaster Recovery** is available to the client-hosted clients and is a complete replica of the client's production database with full historical patient data to be used in the event of the destruction of a client's production database.
+This wiki includes the list of technical writing projects I have worked on.
 
-2. **724Access Read-Only Access** provides 24/7 historical access to clinical data currently available in the Cerner Millennium production database when the Cerner Millennium system or supporting infrastructure is otherwise unavailable yet the network is still functioning.
+It will include an overview of the solution, a brief introduction of what it is, its benefits, and its Impact.
 
-3. **724Access Downtime Viewer** solution provides 24/7 access to a limited subset of clinical data for cases when the network is unavailable.
+Through the last 6 years of my Corporate Journey, I have worked on products related to Healthcare, Analytics, Aerospace, and EduTech domains.
 
-4. **724Access Ambulatory Viewer** helps clients in searching and viewing the appointments in an ambulatory facility for the current day and up to four days into the future. Through nightly processing jobs, CCD reports are generated and replicated for viewing patients' past clinical information for appointments on the current day.
